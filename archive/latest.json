@@ -1,0 +1,35 @@
+{
+  "archive": "The Singularity Archive",
+  "source": "https://www.thesingularityarchive.online",
+  "formatVersion": 1,
+  "generatedAt": "2026-12-28T19:05:55.192Z",
+  "unlocksAt": "2035-01-01T00:00:00.000Z",
+  "capacity": 1000000,
+  "chapter": "Chapter 1: The Genesis Block",
+  "hashAlgorithm": "SHA-256 of the UTF-8 message",
+  "entryCount": 1,
+  "entriesChecksum": "81eeb37527513ea8a6faa6db469ad4350470a1837ef3370ef4acbd241009251c",
+  "entries": [
+    {
+      "id": 1,
+      "x": 450,
+      "y": 450,
+      "width": 9,
+      "height": 5,
+      "color": "#9B8EC4",
+      "author": "Cosmo",
+      "category": "predictions",
+      "sealed": false,
+      "message": "All human diseases including cancer will be cured by 2035.",
+      "public_teaser": null,
+      "link": "https://x.com/kickscosmo",
+      "image_url": "https://www.thesingularityarchive.online/api/media/1",
+      "locked_at": "2026-12-27T21:51:18.097Z",
+      "is_gift": false,
+      "recipient_name": null,
+      "target_year": 2035,
+      "content_hash": "a3d7777731f2d4cd8d182ac8b2517c422d437e36f6ba148d558b42a93ea3c5d8",
+      "sealed_hash": null
+    }
+  ]
+}
