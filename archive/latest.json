@@ -2,11 +2,12 @@
   "archive": "The Singularity Archive",
   "source": "https://www.thesingularityarchive.online",
   "formatVersion": 1,
-  "generatedAt": "2026-12-29T03:31:46.984Z",
+  "generatedAt": "2026-12-30T03:31:47.623Z",
   "unlocksAt": "2035-01-01T00:00:00.000Z",
   "capacity": 1000000,
   "chapter": "Chapter 1: The Genesis Block",
   "hashAlgorithm": "SHA-256 of the UTF-8 message",
+  "sealedHashAlgorithm": "SHA-256 of the UTF-8 string tsa-seal-v1:<nonce>:<message>; the nonce is published with the message from 01 Jan 2035",
   "entryCount": 1,
   "entriesChecksum": "81eeb37527513ea8a6faa6db469ad4350470a1837ef3370ef4acbd241009251c",
   "entries": [
