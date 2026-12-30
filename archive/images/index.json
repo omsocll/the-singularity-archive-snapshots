@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "images": {
+    "1": {
+      "path": "archive/images/1.jpg",
+      "sha256": "5330fc1fafe7af7fc6bebd2b2fef9b9df87ddfa8aff5a4636a1f1e8ce4118df4",
+      "blob": "40b22e30fd1ea2f3d795d95b87edc3a1e603b739"
+    }
+  }
+}
