@@ -2,14 +2,14 @@
   "archive": "The Singularity Archive",
   "source": "https://www.thesingularityarchive.online",
   "formatVersion": 1,
-  "generatedAt": "2026-12-30T03:31:47.623Z",
+  "generatedAt": "2026-12-31T03:31:47.052Z",
   "unlocksAt": "2035-01-01T00:00:00.000Z",
   "capacity": 1000000,
   "chapter": "Chapter 1: The Genesis Block",
   "hashAlgorithm": "SHA-256 of the UTF-8 message",
   "sealedHashAlgorithm": "SHA-256 of the UTF-8 string tsa-seal-v1:<nonce>:<message>; the nonce is published with the message from 01 Jan 2035",
-  "entryCount": 1,
-  "entriesChecksum": "81eeb37527513ea8a6faa6db469ad4350470a1837ef3370ef4acbd241009251c",
+  "entryCount": 2,
+  "entriesChecksum": "b400c8a15a0b7ceebd746b0c8481090e9be67712d31716c989537580abf56cbb",
   "entries": [
     {
       "id": 1,
@@ -31,6 +31,27 @@
       "target_year": 2035,
       "content_hash": "a3d7777731f2d4cd8d182ac8b2517c422d437e36f6ba148d558b42a93ea3c5d8",
       "sealed_hash": null
+    },
+    {
+      "id": 3,
+      "x": 500,
+      "y": 500,
+      "width": 1,
+      "height": 1,
+      "color": "#78B8A0",
+      "author": "Fin mf Daw",
+      "category": "predictions",
+      "sealed": true,
+      "message": null,
+      "public_teaser": "Messi > Ronaldo",
+      "link": null,
+      "image_url": null,
+      "locked_at": "2026-12-30T18:44:51.735Z",
+      "is_gift": false,
+      "recipient_name": null,
+      "target_year": 2035,
+      "content_hash": null,
+      "sealed_hash": "879368f344b7caf65912cf72bcc06bfb52e425501e572cc8daa77322e6011742"
     }
   ]
 }
