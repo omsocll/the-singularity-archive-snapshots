@@ -5,6 +5,21 @@
       "path": "archive/images/1.jpg",
       "sha256": "5330fc1fafe7af7fc6bebd2b2fef9b9df87ddfa8aff5a4636a1f1e8ce4118df4",
       "blob": "40b22e30fd1ea2f3d795d95b87edc3a1e603b739"
+    },
+    "4": {
+      "path": "archive/images/4.jpg",
+      "sha256": "4d081519faeebe9155016d5dcc5e8d09d30eb0ba8d5bf488482e8dec5f40e98b",
+      "blob": "ca16af51184ee394acb1d24a5f3ae99ec776be67"
+    },
+    "5": {
+      "path": "archive/images/5.jpg",
+      "sha256": "ee0972db3b1504b4fce1e7b2dd4054ab2d87db2c8d00ab8b9fdb3d7d81a9c92e",
+      "blob": "e6ee4ecdffd4d8e40dcc1b32406aca11087a7131"
+    },
+    "8": {
+      "path": "archive/images/8.jpg",
+      "sha256": "b8a98587e3139c1f1c0abc8a26d2e9325c82ab93b7f1ef05508fa28484a07151",
+      "blob": "9e1943183b0cbcfe3899bced3b3a5d3bba7093da"
     }
   }
 }
